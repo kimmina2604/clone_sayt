@@ -1,0 +1,468 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: "Geist", sans-serif;
+}
+
+
+
+
+body {
+  color: white;
+  overflow-x: hidden;
+}
+
+
+#background-video {
+  position: fixed;
+  right: 0;
+  bottom: 0;
+  min-width: 100%;
+  min-height: 100%;
+  z-index: -2;
+  object-fit: cover;
+}
+
+
+
+
+.overlay {
+  position: fixed;
+  inset: 0;
+  background: linear-gradient(135deg, rgba(20, 0, 60, 0.8), rgba(120, 0, 60, 0.6));
+  z-index: -1;
+}
+
+
+
+
+
+header.glassmorphism {
+  position: fixed;
+  top: 0;
+  width: 100%;
+  padding: 15px 40px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  backdrop-filter: blur(12px);
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 0 0 15px 15px;
+  z-index: 10;
+}
+
+
+
+
+.logo h1 {
+  font-size: 1.6rem;
+  color: white;
+}
+
+
+
+
+.logo span {
+  color: #2d9cff;
+}
+
+
+
+
+nav ul {
+  display: flex;
+  gap: 30px;
+  list-style: none;
+}
+
+
+
+
+nav a {
+  text-decoration: none;
+  color: white;
+  font-weight: 500;
+  transition: 0.3s;
+}
+
+
+
+
+nav a:hover {
+  color: #2d9cff;
+}
+
+
+
+
+
+#theme-toggle {
+  background: #007bff;
+  border: none;
+  padding: 10px 18px;
+  color: white;
+  border-radius: 10px;
+  cursor: pointer;
+  transition: 0.3s;
+}
+
+
+
+
+#theme-toggle:hover {
+  background: #005fd1;
+}
+
+
+
+
+
+.hero {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  flex-direction: column;
+  padding-top: 60px;
+}
+
+
+
+
+.hero-content h2 {
+  font-size: 2.8rem;
+  font-weight: 700;
+  margin-bottom: 15px;
+}
+
+
+
+
+.hero-content p {
+  font-size: 1.1rem;
+  color: #e0e0e0;
+  margin-bottom: 25px;
+}
+
+
+
+
+.cta-button {
+  background: #007bff;
+  color: white;
+  text-decoration: none;
+  padding: 12px 28px;
+  border-radius: 10px;
+  font-weight: 600;
+  transition: 0.3s;
+}
+
+
+
+
+.cta-button:hover {
+  background: #005fd1;
+}
+
+
+
+
+#cars {
+  padding: 100px 60px;
+  text-align: center;
+}
+
+
+
+
+#cars h2 {
+  font-size: 2.2rem;
+  margin-bottom: 40px;
+  position: relative;
+}
+
+
+
+
+#cars h2::after {
+  content: "";
+  width: 80px;
+  height: 3px;
+  background: #2d9cff;
+  display: block;
+  margin: 10px auto;
+  border-radius: 2px;
+}
+
+
+
+
+.car-gallery {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); /* oldingi 280px dan kichikroq */
+  gap: 20px; /* oralar ixchamroq */
+  justify-items: center;
+}
+
+.car-card {
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  border-radius: 15px;
+  width: 240px; /* o‘lchamni aniq belgilaymiz */
+  box-shadow: 0 4px 15px rgba(0, 0, 0, 0.4);
+  transition: transform 0.3s ease, box-shadow 0.3s ease;
+  overflow: hidden;
+}
+
+.car-card:hover {
+  transform: translateY(-8px);
+  box-shadow: 0 8px 25px rgba(0, 0, 0, 0.6);
+}
+
+.car-card img {
+  width: 100%;
+  height: 160px; /* rasm balandligini kamaytirdik */
+  object-fit: cover;
+  border-radius: 10px;
+}
+
+.car-info {
+  padding: 12px;
+  text-align: left;
+}
+
+.car-info h3 {
+  color: #56a0ff;
+  font-size: 1rem; /* nomni biroz kichiklashtirdik */
+  margin-bottom: 6px;
+}
+
+.car-info p {
+  font-size: 0.85rem;
+  margin-bottom: 3px;
+}
+
+.price {
+  color: #00ff66;
+  font-weight: 600;
+  font-size: 0.95rem;
+  margin-top: 6px;
+}
+
+
+.car-info {
+  padding: 10px 15px;
+  text-align: left;
+}
+
+
+
+
+.car-info h3 {
+  color: #56a0ff;
+  margin-bottom: 6px;
+}
+
+
+
+
+.car-info p {
+  font-size: 0.9rem;
+  margin-bottom: 4px;
+}
+
+
+
+
+.price {
+  color: #0f0;
+  font-weight: bold;
+  font-size: 1rem;
+  margin-top: 5px;
+}
+
+
+
+
+
+.glassmorphism-section {
+  padding: 100px 40px;
+  text-align: center;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+  border-radius: 15px;
+  margin: 60px auto;
+  width: 90%;
+}
+
+
+
+
+.features {
+  display: flex;
+  justify-content: center;
+  flex-wrap: wrap;
+  gap: 25px;
+  margin-top: 30px;
+}
+
+
+
+
+.feature-item {
+  background: rgba(255, 255, 255, 0.1);
+  border-radius: 10px;
+  padding: 20px;
+  width: 250px;
+}
+
+
+
+
+
+#contact {
+  text-align: center;
+  padding: 100px 40px;
+}
+
+
+
+
+.contact-form {
+  max-width: 450px;
+  margin: 0 auto;
+  padding: 30px;
+  border-radius: 15px;
+  background: rgba(255, 255, 255, 0.1);
+  backdrop-filter: blur(12px);
+}
+
+
+
+
+.form-group {
+  margin-bottom: 15px;
+  text-align: left;
+}
+
+
+
+
+label {
+  display: block;
+  font-weight: 500;
+  margin-bottom: 5px;
+}
+
+
+
+
+input,
+textarea {
+  width: 100%;
+  padding: 10px;
+  border-radius: 8px;
+  border: none;
+  outline: none;
+}
+
+
+
+
+footer {
+  text-align: center;
+  padding: 25px 0;
+  background: rgba(255, 255, 255, 0.08);
+  backdrop-filter: blur(8px);
+  font-size: 0.9rem;
+}
+
+
+/* ==== Kontakt Forma ==== */
+#contact {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  padding: 100px 20px;
+}
+
+
+.contact-form {
+  width: 100%;
+  max-width: 600px;
+  padding: 40px;
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.08);
+  border: 1px solid rgba(255, 255, 255, 0.18);
+  box-shadow: 0 20px 40px rgba(0, 0, 0, 0.35);
+  backdrop-filter: blur(25px);
+  -webkit-backdrop-filter: blur(25px);
+  color: #fff;
+}
+
+
+.contact-form label {
+  display: block;
+  font-size: 1rem;
+  margin-bottom: 6px;
+  color: #e5e5e5;
+  font-weight: 500;
+}
+
+
+.contact-form input,
+.contact-form textarea {
+  width: 100%;
+  padding: 12px 15px;
+  border-radius: 10px;
+  border: 1px solid rgba(255, 255, 255, 0.25);
+  background: rgba(255, 255, 255, 0.05);
+  color: #fff;
+  font-size: 1rem;
+  margin-bottom: 18px;
+  outline: none;
+  transition: all 0.3s ease;
+}
+
+
+.contact-form input:focus,
+.contact-form textarea:focus {
+  border-color: #007bff;
+  background: rgba(255, 255, 255, 0.1);
+  box-shadow: 0 0 10px rgba(0, 123, 255, 0.4);
+}
+
+
+.contact-form button,
+.contact-form .cta-button {
+  width: 100%;
+  background: linear-gradient(90deg, #007bff, #1a75ff);
+  border: none;
+  padding: 14px;
+  border-radius: 35px;
+  color: white;
+  font-size: 1.1rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.3s ease;
+  box-shadow: 0 10px 25px rgba(0, 123, 255, 0.5);
+}
+
+
+.contact-form button:hover,
+.contact-form .cta-button:hover {
+  background: linear-gradient(90deg, #0061d9, #0052cc);
+  transform: translateY(-2px);
+  box-shadow: 0 12px 28px rgba(0, 123, 255, 0.6);
+}
+
+
+
+.contact-form input::placeholder,
+.contact-form textarea::placeholder {
+  color: rgba(255, 255, 255, 0.6);
+}
+
+
